@@ -51,6 +51,7 @@
 |8|Update inventory records|Infrared occupancy sensors|Shelf weight sensors|Count increments for each item sorted|Count increments for each item sorted|
 |9|Display inventory records|LCD display|LCD display|LCD display|LCD display|
 
+![WhatsApp Image 2026-03-15 at 7 11 20 PM](https://github.com/user-attachments/assets/a6685536-34b8-4b28-9d05-5d3efd684b66)
 
 
 
