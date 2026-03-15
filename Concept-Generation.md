@@ -4,7 +4,7 @@
 |-------------------------------|-------------------------------|
 |Recieve item|Transfer items to sorting stage|
 |Sort items|Distinguish item type|
-|Sort items|Determine the category of item|
+|Store items|Determine the category of item|
 |Retrieve items on request|Assign identification code|
 |Dispatch items           |Analyze available space
 |Provide inventory informaton |Match item characteristics with location|
