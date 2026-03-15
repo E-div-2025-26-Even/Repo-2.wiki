@@ -1,6 +1,6 @@
 #  Sorting,Storage and Retrival System
 
-### User and Designer's questionaries are classified into
+ User and Designer's questionaries are classified into
 * Objective
 * Constraints
 * Functions
