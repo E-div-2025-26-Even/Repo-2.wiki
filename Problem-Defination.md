@@ -6,7 +6,7 @@
 * Functions
 
 
-<img width="1600" height="296" alt="image" src="https://github.com/user-attachments/assets/672568c3-8942-48b9-bbbe-b0ec2dab581b" />
+<img width="1919" height="377" alt="Screenshot 2026-03-15 163826" src="https://github.com/user-attachments/assets/cace6df5-339d-4b3d-b380-8ee387a80f2c" />
 
 ### Problem Defination
 
